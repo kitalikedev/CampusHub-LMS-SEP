@@ -1,5 +1,7 @@
 # 10 — Đặc tả việc giao
 
+> **Lưu ý đồng bộ SEP (Group 2):** Tài liệu dưới đây là đặc tả kỹ thuật tham khảo từ giai đoạn trước. Về **lịch trình chính thức (`16/12/2026 → 06/04/2027`, 5 Sprint, nghỉ Tết `27/01–16/02/2027`)**, **phân công thành viên**, và **quy ước nhánh Git (`feat/CH-xx-...`, `docs/CH-xx-...`, commit `CH-xx: ...`)**, luôn tuân thủ theo `README.md`, `AGENTS.md`, `docs/PROGRESS.md` và **Jira Space `CH`**.
+
 > Phiên bản 0.1 · 2026-11-09 · Mỗi việc có mã T-xx; nhánh git đặt tên `feat/T-xx-<mô-tả-ngắn>` (AGENTS.md).
 
 ## 1. Thành viên

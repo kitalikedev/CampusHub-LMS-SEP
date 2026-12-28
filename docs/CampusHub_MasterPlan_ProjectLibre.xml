@@ -210,7 +210,7 @@
     <Task>
       <UID>6</UID>
       <ID>6</ID>
-      <Name>SEP-01: Finalize Proposal Document &amp; ProjectLibre Master Plan</Name>
+      <Name>CH-42 | SEP-01: Finalize Proposal Document &amp; ProjectLibre Master Plan</Name>
       <WBS>1.5</WBS>
       <OutlineNumber>1.5</OutlineNumber>
       <OutlineLevel>2</OutlineLevel>
@@ -225,7 +225,7 @@
     <Task>
       <UID>7</UID>
       <ID>7</ID>
-      <Name>SEP-02: Create UI/UX Wireframes &amp; VNUK Design System</Name>
+      <Name>CH-43 | SEP-02: Create UI/UX Wireframes &amp; VNUK Design System</Name>
       <WBS>1.6</WBS>
       <OutlineNumber>1.6</OutlineNumber>
       <OutlineLevel>2</OutlineLevel>
@@ -366,7 +366,7 @@
     <Task>
       <UID>14</UID>
       <ID>14</ID>
-      <Name>SEP-03: Setup GitHub Actions CI, Full-Stack Docker &amp; Code Quality Fixes</Name>
+      <Name>CH-44 | SEP-03: Setup GitHub Actions CI, Full-Stack Docker &amp; Code Quality Fixes</Name>
       <WBS>2.5</WBS>
       <OutlineNumber>2.5</OutlineNumber>
       <OutlineLevel>2</OutlineLevel>
@@ -705,7 +705,7 @@
     <Task>
       <UID>31</UID>
       <ID>31</ID>
-      <Name>SEP-04: Author SRS, SDD &amp; QA Test Cases / Bug Report Document</Name>
+      <Name>CH-45 | SEP-04: Author SRS, SDD &amp; QA Test Cases / Bug Report Document</Name>
       <WBS>3.10</WBS>
       <OutlineNumber>3.10</OutlineNumber>
       <OutlineLevel>2</OutlineLevel>
@@ -1002,7 +1002,7 @@
     <Task>
       <UID>46</UID>
       <ID>46</ID>
-      <Name>SEP-05: Author User Manual &amp; Deployment Guide (Release Package)</Name>
+      <Name>CH-46 | SEP-05: Author User Manual &amp; Deployment Guide (Release Package)</Name>
       <WBS>5.5</WBS>
       <OutlineNumber>5.5</OutlineNumber>
       <OutlineLevel>2</OutlineLevel>

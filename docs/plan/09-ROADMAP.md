@@ -1,5 +1,7 @@
 # 09 — Lộ trình, tiến độ, nợ kỹ thuật và rủi ro
 
+> **Lưu ý đồng bộ SEP (Group 2):** Tài liệu dưới đây là đặc tả kỹ thuật tham khảo từ giai đoạn trước. Về **lịch trình chính thức (`16/12/2026 → 06/04/2027`, 5 Sprint, nghỉ Tết `27/01–16/02/2027`)**, **phân công thành viên**, và **quy ước nhánh Git (`feat/CH-xx-...`, `docs/CH-xx-...`, commit `CH-xx: ...`)**, luôn tuân thủ theo `README.md`, `AGENTS.md`, `docs/PROGRESS.md` và **Jira Space `CH`**.
+
 > Phiên bản 0.1 · 2026-11-09 · Hạn chung khoảng **2026-11-23** (DEC-A1). Không chia việc theo từng ngày; các mốc dưới đây là mục tiêu để biết nhóm đang nhanh hay chậm.
 
 ## 1. Giai đoạn
