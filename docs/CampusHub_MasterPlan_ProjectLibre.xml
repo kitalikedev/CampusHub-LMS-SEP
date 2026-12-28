@@ -131,15 +131,15 @@
     <Task>
       <UID>1</UID>
       <ID>1</ID>
-      <Name>Sprint 0 - Planning (16/12 - 29/12/2026 | 14d)</Name>
+      <Name>Sprint 0 - Planning (16/12/2026 - 05/01/2027 | 21d)</Name>
       <WBS>1</WBS>
       <OutlineNumber>1</OutlineNumber>
       <OutlineLevel>1</OutlineLevel>
       <Summary>1</Summary>
       <Milestone>0</Milestone>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
-      <Duration>PT80H0M0S</Duration>
+      <Finish>2027-01-05T17:00:00</Finish>
+      <Duration>PT120H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -153,8 +153,8 @@
       <Summary>0</Summary>
       <Milestone>0</Milestone>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-21T17:00:00</Finish>
-      <Duration>PT32H0M0S</Duration>
+      <Finish>2026-12-22T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -168,8 +168,8 @@
       <Summary>0</Summary>
       <Milestone>0</Milestone>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-22T17:00:00</Finish>
-      <Duration>PT40H0M0S</Duration>
+      <Finish>2026-12-24T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -183,8 +183,8 @@
       <Summary>0</Summary>
       <Milestone>0</Milestone>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-22T17:00:00</Finish>
-      <Duration>PT40H0M0S</Duration>
+      <Finish>2026-12-24T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -197,9 +197,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-23T08:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
-      <Duration>PT40H0M0S</Duration>
+      <Start>2026-12-25T08:00:00</Start>
+      <Finish>2027-01-05T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -217,8 +217,8 @@
       <Summary>0</Summary>
       <Milestone>0</Milestone>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-23T17:00:00</Finish>
-      <Duration>PT48H0M0S</Duration>
+      <Finish>2026-12-25T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -231,9 +231,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-22T08:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
-      <Duration>PT48H0M0S</Duration>
+      <Start>2026-12-25T08:00:00</Start>
+      <Finish>2027-01-05T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -250,8 +250,8 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>1</Milestone>
-      <Start>2026-12-29T17:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
+      <Start>2027-01-05T17:00:00</Start>
+      <Finish>2027-01-05T17:00:00</Finish>
       <Duration>PT0H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
@@ -275,15 +275,15 @@
     <Task>
       <UID>9</UID>
       <ID>9</ID>
-      <Name>Sprint 1 - Core &amp; Academics (30/12/2026 - 26/01/2027 | 28d)</Name>
+      <Name>Sprint 1 - Core &amp; Academics (06/01 - 26/01/2027 | 21d)</Name>
       <WBS>2</WBS>
       <OutlineNumber>2</OutlineNumber>
       <OutlineLevel>1</OutlineLevel>
       <Summary>1</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-30T08:00:00</Start>
+      <Start>2027-01-06T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
-      <Duration>PT160H0M0S</Duration>
+      <Duration>PT120H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
     </Task>
@@ -296,9 +296,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-04T17:00:00</Finish>
-      <Duration>PT32H0M0S</Duration>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-08T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -315,9 +315,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-05T08:00:00</Start>
-      <Finish>2027-01-11T17:00:00</Finish>
-      <Duration>PT40H0M0S</Duration>
+      <Start>2027-01-11T08:00:00</Start>
+      <Finish>2027-01-14T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -334,9 +334,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-12T08:00:00</Start>
-      <Finish>2027-01-18T17:00:00</Finish>
-      <Duration>PT40H0M0S</Duration>
+      <Start>2027-01-15T08:00:00</Start>
+      <Finish>2027-01-20T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -353,9 +353,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-19T08:00:00</Start>
+      <Start>2027-01-21T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
-      <Duration>PT48H0M0S</Duration>
+      <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -372,8 +372,8 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-04T17:00:00</Finish>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
@@ -391,9 +391,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-12T08:00:00</Start>
-      <Finish>2027-01-19T17:00:00</Finish>
-      <Duration>PT48H0M0S</Duration>
+      <Start>2027-01-15T08:00:00</Start>
+      <Finish>2027-01-21T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -410,9 +410,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-07T17:00:00</Finish>
-      <Duration>PT56H0M0S</Duration>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-13T17:00:00</Finish>
+      <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -429,9 +429,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-08T08:00:00</Start>
-      <Finish>2027-01-19T17:00:00</Finish>
-      <Duration>PT64H0M0S</Duration>
+      <Start>2027-01-14T08:00:00</Start>
+      <Finish>2027-01-22T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -448,9 +448,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-11T17:00:00</Finish>
-      <Duration>PT72H0M0S</Duration>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-14T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -467,9 +467,9 @@
       <OutlineLevel>2</OutlineLevel>
       <Summary>0</Summary>
       <Milestone>0</Milestone>
-      <Start>2027-01-12T08:00:00</Start>
+      <Start>2027-01-15T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
-      <Duration>PT88H0M0S</Duration>
+      <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
       <Priority>500</Priority>
       <PredecessorLink>
@@ -1144,89 +1144,89 @@
       <TaskUID>2</TaskUID>
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
-      <Work>PT32H0M0S</Work>
+      <Work>PT40H0M0S</Work>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-21T17:00:00</Finish>
+      <Finish>2026-12-22T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>2</UID>
       <TaskUID>3</TaskUID>
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
-      <Work>PT40H0M0S</Work>
+      <Work>PT56H0M0S</Work>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-22T17:00:00</Finish>
+      <Finish>2026-12-24T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>3</UID>
       <TaskUID>4</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT40H0M0S</Work>
+      <Work>PT56H0M0S</Work>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-22T17:00:00</Finish>
+      <Finish>2026-12-24T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>4</UID>
       <TaskUID>5</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT40H0M0S</Work>
-      <Start>2026-12-23T08:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
+      <Work>PT64H0M0S</Work>
+      <Start>2026-12-25T08:00:00</Start>
+      <Finish>2027-01-05T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>5</UID>
       <TaskUID>6</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT48H0M0S</Work>
+      <Work>PT64H0M0S</Work>
       <Start>2026-12-16T08:00:00</Start>
-      <Finish>2026-12-23T17:00:00</Finish>
+      <Finish>2026-12-25T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>6</UID>
       <TaskUID>7</TaskUID>
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
-      <Work>PT48H0M0S</Work>
-      <Start>2026-12-22T08:00:00</Start>
-      <Finish>2026-12-29T17:00:00</Finish>
+      <Work>PT64H0M0S</Work>
+      <Start>2026-12-25T08:00:00</Start>
+      <Finish>2027-01-05T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>7</UID>
       <TaskUID>10</TaskUID>
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
-      <Work>PT32H0M0S</Work>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-04T17:00:00</Finish>
+      <Work>PT24H0M0S</Work>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-08T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>8</UID>
       <TaskUID>11</TaskUID>
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
-      <Work>PT40H0M0S</Work>
-      <Start>2027-01-05T08:00:00</Start>
-      <Finish>2027-01-11T17:00:00</Finish>
+      <Work>PT32H0M0S</Work>
+      <Start>2027-01-11T08:00:00</Start>
+      <Finish>2027-01-14T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>9</UID>
       <TaskUID>12</TaskUID>
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
-      <Work>PT40H0M0S</Work>
-      <Start>2027-01-12T08:00:00</Start>
-      <Finish>2027-01-18T17:00:00</Finish>
+      <Work>PT32H0M0S</Work>
+      <Start>2027-01-15T08:00:00</Start>
+      <Finish>2027-01-20T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>10</UID>
       <TaskUID>13</TaskUID>
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
-      <Work>PT48H0M0S</Work>
-      <Start>2027-01-19T08:00:00</Start>
+      <Work>PT32H0M0S</Work>
+      <Start>2027-01-21T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
     </Assignment>
     <Assignment>
@@ -1235,52 +1235,52 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-04T17:00:00</Finish>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>12</UID>
       <TaskUID>15</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT48H0M0S</Work>
-      <Start>2027-01-12T08:00:00</Start>
-      <Finish>2027-01-19T17:00:00</Finish>
+      <Work>PT40H0M0S</Work>
+      <Start>2027-01-15T08:00:00</Start>
+      <Finish>2027-01-21T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>13</UID>
       <TaskUID>16</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT56H0M0S</Work>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-07T17:00:00</Finish>
+      <Work>PT48H0M0S</Work>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-13T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>14</UID>
       <TaskUID>17</TaskUID>
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
-      <Work>PT64H0M0S</Work>
-      <Start>2027-01-08T08:00:00</Start>
-      <Finish>2027-01-19T17:00:00</Finish>
+      <Work>PT56H0M0S</Work>
+      <Start>2027-01-14T08:00:00</Start>
+      <Finish>2027-01-22T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>15</UID>
       <TaskUID>18</TaskUID>
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
-      <Work>PT72H0M0S</Work>
-      <Start>2026-12-30T08:00:00</Start>
-      <Finish>2027-01-11T17:00:00</Finish>
+      <Work>PT56H0M0S</Work>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-14T17:00:00</Finish>
     </Assignment>
     <Assignment>
       <UID>16</UID>
       <TaskUID>19</TaskUID>
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
-      <Work>PT88H0M0S</Work>
-      <Start>2027-01-12T08:00:00</Start>
+      <Work>PT64H0M0S</Work>
+      <Start>2027-01-15T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
     </Assignment>
     <Assignment>
