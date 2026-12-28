@@ -27,8 +27,8 @@ jobs:
       - name: Run pytest (when test files exist)
         working-directory: api
         env:
-          DATABASE_URL: sqlite:///:memory:
-          JWT_SECRET: ci-placeholder-secret-must-be-at-least-32-chars-long
+          DATABASE_URL: "sqlite:///:memory:"
+          JWT_SECRET: "ci-placeholder-secret-must-be-at-least-32-chars-long"
         run: |
           if find tests -name "test_*.py" | grep -q .; then
             pytest -q
