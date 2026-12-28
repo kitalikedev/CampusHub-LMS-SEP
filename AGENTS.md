@@ -33,12 +33,18 @@ Investigate → plan → **review/approve** → implement → verify → PR revi
 - Call backend only through `lib/api/client.ts`; render errors by `error.code`.
 - Format dates/times in `Asia/Ho_Chi_Minh` via `lib/format.ts`.
 
-## 4. Git & Jira Integration
+## 4. Git, GitHub Issues & Jira Integration
 
 - **Repository:** `https://github.com/kitalikedev/CampusHub-LMS-SEP` (default branch: `main`).
+- **Mandatory Issue-per-Ticket:** Every Jira ticket (`CH-xx`) **must** have a matching GitHub Issue (`#<issue>`, titled `[CH-xx] <summary>`).
 - **Branch naming:** `feat/CH-xx-short-description`, `fix/CH-xx-...`, `docs/CH-xx-...`.
-- **Commit format:** `CH-xx: short description` (e.g., `CH-16: prevent overlapping section enrollments`).
-- Never push directly to `main`; always open a Pull Request referencing the Jira key, related FR/BR codes, test results, and UI screenshots if applicable.
+- **Commit format:** MUST link **both** Jira and GitHub Issue:
+  `CH-xx: short description (refs #<issue>)`
+  *(e.g., `CH-16: prevent overlapping section enrollments (refs #10)`)*
+- **Pull Request rules:**
+  - Never push directly to `main`; always open a PR into `main`.
+  - PR title **must** start with `CH-xx:` and PR description **must** include `Closes #<issue>` (or `Fixes #<issue>`) so merging automatically closes the GitHub Issue and updates Jira `Development`.
+  - Include related FR/BR codes, test/verification results, and UI screenshots if applicable.
 - Keep commits incremental per Sprint/ticket so Git history accurately reflects team progress.
 
 ## 5. Forbidden Actions

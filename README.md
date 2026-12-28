@@ -44,19 +44,22 @@ CampusHub-LMS-SEP/
 └── README.md
 ```
 
-## Scrum & Git Workflow (Jira ↔ GitHub)
+## Scrum & Git Workflow (Jira ↔ GitHub Issues ↔ PR)
 
-1. Start from an assigned Jira ticket (e.g., `CH-7`, `CH-11`). Move the card to **`In Progress`**.
+1. Start from an assigned Jira ticket (e.g., `CH-7`, `CH-11`) and its matching **GitHub Issue** (`#<issue>`, titled `[CH-xx] <summary>`). Move the Jira card to **`In Progress`**.
 2. Branch off `main` using the Jira key:
    ```bash
    git checkout -b feat/CH-xx-short-description
    ```
-3. Commit using the Jira key so GitHub for Jira links commits automatically:
+3. Commit linking **both** the Jira key and GitHub Issue number so both platforms track every commit automatically:
    ```bash
-   git commit -m "CH-xx: concise description"
+   git commit -m "CH-xx: concise description (refs #<issue>)"
    ```
-4. Push your branch, open a Pull Request into `main`, wait for CI checks and Lead review.
-5. After merging into `main`, move the Jira card to **`Done`**.
+4. Push your branch and open a Pull Request into `main`:
+   - PR title starts with `CH-xx: ...`
+   - PR body includes `Closes #<issue>` (uses `.github/PULL_REQUEST_TEMPLATE.md`)
+   - Wait for CI checks and Lead review.
+5. After merging into `main`, the GitHub Issue closes automatically — move the Jira card to **`Done`**.
 
 > Do **not** push directly to `main`, and never commit `.env`, `venv/`, `node_modules/`, `.next/`, or `api/storage/`.
 
