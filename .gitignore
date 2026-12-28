@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+api/venv/
+__pycache__/
+*.pyc
+api/storage/
+api/*.db
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Tools & OS
+.claude/
+.DS_Store
+
+# Local backups
+_backup/
