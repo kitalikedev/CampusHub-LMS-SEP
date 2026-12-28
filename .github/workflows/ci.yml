@@ -8,15 +8,15 @@ on:
 
 jobs:
   backend:
-    name: Backend Checks (Python 3.9)
+    name: Backend Checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.9
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.12"
 
       - name: Install backend dependencies
         working-directory: api
@@ -37,7 +37,7 @@ jobs:
           fi
 
   frontend:
-    name: Frontend Checks (Node 20)
+    name: Frontend Checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
