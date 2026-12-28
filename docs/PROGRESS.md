@@ -7,8 +7,8 @@
 
 | Sprint | Dates | Length | Items | Points | Nam (BE) | Dũng (FE) | Phú (BA/QA) | Status |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| **Sprint 0 - Planning** | `16/12/2026 – 29/12/2026` | 14d (2w) | 6 | 17 | 3 | 6 | 8 | In Planning |
-| **Sprint 1 - Core & Academics** | `30/12/2026 – 26/01/2027` | 28d (4w) | 10 | 44 | 23 | 10 | 11 | Not Started |
+| **Sprint 0 - Planning** | `16/12/2026 – 05/01/2027` | 21d (3w) | 6 | 17 | 3 | 6 | 8 | Active (`CH-7`, `CH-42` Done) |
+| **Sprint 1 - Core & Academics** | `06/01/2027 – 26/01/2027` | 21d (3w) | 10 | 44 | 23 | 10 | 11 | Not Started |
 | *Tet Holiday 2027* | *`27/01/2027 – 16/02/2027`* | *21d (3w)* | *—* | *—* | *—* | *—* | *—* | *Break* |
 | **Sprint 2: Enrollment & Grading** | `17/02/2027 – 09/03/2027` | 21d (3w) | 10 | 55 | 21 | 16 | 18 | Not Started |
 | **Sprint 3 - Frontend & Features** | `10/03/2027 – 23/03/2027` | 14d (2w) | 6 | 35 | 11 | 16 | 8 | Not Started |
@@ -23,6 +23,7 @@
 
 ## 3. Current Status (2026-12-28)
 
-- Clean SEP repository `CampusHub-LMS-SEP` initialized with `main` branch and Sprint 0 PR branch `feat/CH-7-repo-setup`.
-- Included in `CH-7`: `.gitignore`, `README.md`, `AGENTS.md`, `api/requirements.txt`, `api/.env.example`, `api/docker-compose.yml` (`campushub_v3`), `web/.env.example`, `.github/workflows/ci.yml`, `docs/plan/`, submitted `docs/Group2_Proposal_CampusHub_v1.0.docx`, synced `docs/CampusHub_MasterPlan_ProjectLibre.xml`, and synced `docs/CampusHub_Backlog_Jira.csv`.
-- Legacy prototype (`CampusHub-LMS-`) is kept locally as a reference only; implementation modules will be added cleanly via per-ticket PRs starting Sprint 1 (`30/12/2026`).
+- Clean SEP repository `CampusHub-LMS-SEP` initialized on `main` via merged PR `#41` (`CH-7` / Issue `#1` closed), with GitHub Actions CI (`Backend Checks` + `Frontend Checks`), `main` branch protection, 5 Sprint Milestones, 9 Labels, and 40 GitHub Issues (`#1`–`#40` mapped 1-to-1 with Jira `CH-7`–`CH-46`).
+- `Sprint 0 - Planning` extended by +1 week (`16/12/2026 – 05/01/2027`, 21d) and `Sprint 1 - Core & Academics` balanced to `06/01/2027 – 26/01/2027` (21d) — keeping total active time at **13 weeks (65 workdays)** and end date at **`06/04/2027`**.
+- Completed in Sprint 0: `CH-7` (`#1`, repo skeleton & CI) and `CH-42` (`#36`, Proposal & ProjectLibre XML). Remaining: `CH-8` (`#2`), `CH-9` (`#3`), `CH-10` (`#4`), `CH-43` (`#37`).
+- Legacy prototype (`CampusHub-LMS-`) is kept locally as a reference only; implementation modules will be added cleanly via per-ticket PRs starting Sprint 1 (`06/01/2027`).
