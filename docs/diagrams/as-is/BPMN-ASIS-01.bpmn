@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+                  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+                  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+                  id="Definitions_BPMN_ASIS_01"
+                  targetNamespace="http://campushub.vnuk.edu.vn/bpmn/as-is">
+  <bpmn:collaboration id="Collaboration_ASIS_01">
+    <bpmn:participant id="Participant_CampusHub" name="CampusHub v3 (As-Is) — Quy trình học tập hiện tại (BPMN-ASIS-01 · v1.0 · Võ Xuân Phú · 2026-12-29)" processRef="Process_ASIS_01" />
+  </bpmn:collaboration>
+
+  <bpmn:process id="Process_ASIS_01" name="Quy trình học tập hiện tại (As-Is)" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_ASIS_01">
+      <bpmn:lane id="Lane_Student" name="Sinh viên">
+        <bpmn:flowNodeRef>StartEvent_1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Enroll</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_SubmitLink</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_ViewTranscript</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>EndEvent_1</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Instructor" name="Giảng viên">
+        <bpmn:flowNodeRef>Task_CreateAssign</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Grade</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_System" name="Hệ thống (CampusHub cũ)">
+        <bpmn:flowNodeRef>Task_SaveEnroll</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_SaveSub</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gateway_HasGrade</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_UpdateGrade</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_CalcGPA</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_CalcGPAZero</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+
+    <!-- Student flow nodes -->
+    <bpmn:startEvent id="StartEvent_1" name="Bắt đầu học kỳ">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="Task_Enroll" name="Chọn khóa học và bấm Đăng ký">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="Task_SubmitLink" name="Nộp bài bằng link (hoặc nộp lại)">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_6</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="Task_ViewTranscript" name="Xem bảng điểm &amp; GPA">
+      <bpmn:incoming>Flow_13</bpmn:incoming>
+      <bpmn:outgoing>Flow_14</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:endEvent id="EndEvent_1" name="Kết thúc">
+      <bpmn:incoming>Flow_14</bpmn:incoming>
+    </bpmn:endEvent>
+
+    <!-- Instructor flow nodes -->
+    <bpmn:userTask id="Task_CreateAssign" name="Tạo bài tập (hạn nộp, weight)">
+      <bpmn:incoming>Flow_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_5</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="Task_Grade" name="Chấm điểm (0-100) &amp; nhận xét">
+      <bpmn:incoming>Flow_7</bpmn:incoming>
+      <bpmn:outgoing>Flow_8</bpmn:outgoing>
+    </bpmn:userTask>
+
+    <!-- System flow nodes -->
+    <bpmn:serviceTask id="Task_SaveEnroll" name="Lưu trực tiếp vào enrollments (POST /courses/{id}/enroll)">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_4</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_SaveSub" name="INSERT bản ghi mới vào submissions (POST /assignments/{id}/submit)">
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_UpdateGrade" name="Cập nhật điểm (POST /submissions/{id}/grade)">
+      <bpmn:incoming>Flow_8</bpmn:incoming>
+      <bpmn:outgoing>Flow_9</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="Gateway_HasGrade" name="Môn có bài đã chấm?">
+      <bpmn:incoming>Flow_9</bpmn:incoming>
+      <bpmn:outgoing>Flow_10</bpmn:outgoing>
+      <bpmn:outgoing>Flow_11</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Task_CalcGPA" name="Tính điểm môn &amp; GPA đều (không theo tín chỉ)">
+      <bpmn:incoming>Flow_10</bpmn:incoming>
+      <bpmn:outgoing>Flow_13</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Task_CalcGPAZero" name="Gán 0.0 / điểm F vào GPA (ISS-05)">
+      <bpmn:incoming>Flow_11</bpmn:incoming>
+      <bpmn:outgoing>Flow_12</bpmn:outgoing>
+    </bpmn:serviceTask>
+
+    <!-- Sequence flows -->
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_Enroll" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_Enroll" targetRef="Task_SaveEnroll" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_SaveEnroll" targetRef="Task_CreateAssign" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_CreateAssign" targetRef="Task_SubmitLink" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_SubmitLink" targetRef="Task_SaveSub" />
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="Task_SaveSub" targetRef="Task_Grade" />
+    <bpmn:sequenceFlow id="Flow_8" sourceRef="Task_Grade" targetRef="Task_UpdateGrade" />
+    <bpmn:sequenceFlow id="Flow_9" sourceRef="Task_UpdateGrade" targetRef="Gateway_HasGrade" />
+    <bpmn:sequenceFlow id="Flow_10" name="Có" sourceRef="Gateway_HasGrade" targetRef="Task_CalcGPA" />
+    <bpmn:sequenceFlow id="Flow_11" name="Chưa có" sourceRef="Gateway_HasGrade" targetRef="Task_CalcGPAZero" />
+    <bpmn:sequenceFlow id="Flow_12" sourceRef="Task_CalcGPAZero" targetRef="Task_ViewTranscript" />
+    <bpmn:sequenceFlow id="Flow_13" sourceRef="Task_CalcGPA" targetRef="Task_ViewTranscript" />
+    <bpmn:sequenceFlow id="Flow_14" sourceRef="Task_ViewTranscript" targetRef="EndEvent_1" />
+
+    <!-- Text annotations for missing controls / ISS -->
+    <bpmn:textAnnotation id="Annot_Enroll">
+      <bpmn:text>Thiếu kiểm soát: Đăng ký tự do, KHÔNG kiểm tra sĩ số, tiên quyết, trùng lịch hay đợt đăng ký.</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Assoc_Enroll" sourceRef="Task_SaveEnroll" targetRef="Annot_Enroll" />
+
+    <bpmn:textAnnotation id="Annot_Sub">
+      <bpmn:text>ISS-06 &amp; ISS-03 (P0/P1): KHÔNG chặn nộp sau hạn; nộp lại tạo bản ghi trùng (thiếu UNIQUE), bảng điểm đọc bản cũ gây "mất điểm".</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Assoc_Sub" sourceRef="Task_SaveSub" targetRef="Annot_Sub" />
+
+    <bpmn:textAnnotation id="Annot_Grade">
+      <bpmn:text>ISS-02 (P0): KHÔNG kiểm tra course.instructor_id — GV lớp khác vẫn chấm/ghi đè 0 điểm thành công (200 OK).</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Assoc_Grade" sourceRef="Task_UpdateGrade" targetRef="Annot_Grade" />
+
+    <bpmn:textAnnotation id="Annot_GPA">
+      <bpmn:text>ISS-05 (P1): Môn chưa có bài được chấm vẫn bị tính 0.0 / F vào GPA; GPA không tính theo trọng số tín chỉ.</bpmn:text>
+    </bpmn:textAnnotation>
+    <bpmn:association id="Assoc_GPA" sourceRef="Task_CalcGPAZero" targetRef="Annot_GPA" />
+  </bpmn:process>
+
+  <bpmndi:BPMNDiagram id="BPMNDiagram_ASIS_01">
+    <bpmndi:BPMNPlane id="BPMNPlane_ASIS_01" bpmnElement="Collaboration_ASIS_01">
+      <bpmndi:BPMNShape id="Participant_CampusHub_di" bpmnElement="Participant_CampusHub" isHorizontal="true">
+        <dc:Bounds x="80" y="60" width="1460" height="650" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Student_di" bpmnElement="Lane_Student" isHorizontal="true">
+        <dc:Bounds x="110" y="60" width="1430" height="175" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Instructor_di" bpmnElement="Lane_Instructor" isHorizontal="true">
+        <dc:Bounds x="110" y="235" width="1430" height="165" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_System_di" bpmnElement="Lane_System" isHorizontal="true">
+        <dc:Bounds x="110" y="400" width="1430" height="310" />
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNShape id="StartEvent_1_di" bpmnElement="StartEvent_1">
+        <dc:Bounds x="150" y="130" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Enroll_di" bpmnElement="Task_Enroll">
+        <dc:Bounds x="230" y="108" width="150" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_SaveEnroll_di" bpmnElement="Task_SaveEnroll">
+        <dc:Bounds x="220" y="445" width="170" height="84" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_CreateAssign_di" bpmnElement="Task_CreateAssign">
+        <dc:Bounds x="425" y="278" width="155" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_SubmitLink_di" bpmnElement="Task_SubmitLink">
+        <dc:Bounds x="580" y="108" width="160" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_SaveSub_di" bpmnElement="Task_SaveSub">
+        <dc:Bounds x="570" y="445" width="180" height="84" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Grade_di" bpmnElement="Task_Grade">
+        <dc:Bounds x="790" y="278" width="160" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_UpdateGrade_di" bpmnElement="Task_UpdateGrade">
+        <dc:Bounds x="790" y="445" width="175" height="84" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gateway_HasGrade_di" bpmnElement="Gateway_HasGrade" isMarkerVisible="true">
+        <dc:Bounds x="1020" y="462" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_CalcGPA_di" bpmnElement="Task_CalcGPA">
+        <dc:Bounds x="1125" y="420" width="175" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_CalcGPAZero_di" bpmnElement="Task_CalcGPAZero">
+        <dc:Bounds x="1125" y="518" width="175" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_ViewTranscript_di" bpmnElement="Task_ViewTranscript">
+        <dc:Bounds x="1290" y="108" width="150" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="EndEvent_1_di" bpmnElement="EndEvent_1">
+        <dc:Bounds x="1475" y="130" width="36" height="36" />
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNShape id="Annot_Enroll_di" bpmnElement="Annot_Enroll">
+        <dc:Bounds x="195" y="585" width="225" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Annot_Sub_di" bpmnElement="Annot_Sub">
+        <dc:Bounds x="515" y="585" width="265" height="90" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Annot_Grade_di" bpmnElement="Annot_Grade">
+        <dc:Bounds x="805" y="585" width="250" height="90" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Annot_GPA_di" bpmnElement="Annot_GPA">
+        <dc:Bounds x="1105" y="610" width="250" height="80" />
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNEdge id="Flow_1_di" bpmnElement="Flow_1">
+        <di:waypoint x="186" y="148" />
+        <di:waypoint x="230" y="148" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_2_di" bpmnElement="Flow_2">
+        <di:waypoint x="305" y="188" />
+        <di:waypoint x="305" y="445" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_4_di" bpmnElement="Flow_4">
+        <di:waypoint x="390" y="487" />
+        <di:waypoint x="408" y="487" />
+        <di:waypoint x="408" y="318" />
+        <di:waypoint x="425" y="318" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_5_di" bpmnElement="Flow_5">
+        <di:waypoint x="502" y="278" />
+        <di:waypoint x="502" y="148" />
+        <di:waypoint x="580" y="148" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_6_di" bpmnElement="Flow_6">
+        <di:waypoint x="660" y="188" />
+        <di:waypoint x="660" y="445" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_7_di" bpmnElement="Flow_7">
+        <di:waypoint x="750" y="487" />
+        <di:waypoint x="770" y="487" />
+        <di:waypoint x="770" y="318" />
+        <di:waypoint x="790" y="318" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_8_di" bpmnElement="Flow_8">
+        <di:waypoint x="870" y="358" />
+        <di:waypoint x="870" y="445" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_9_di" bpmnElement="Flow_9">
+        <di:waypoint x="965" y="487" />
+        <di:waypoint x="1020" y="487" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_10_di" bpmnElement="Flow_10">
+        <di:waypoint x="1045" y="462" />
+        <di:waypoint x="1045" y="456" />
+        <di:waypoint x="1125" y="456" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_11_di" bpmnElement="Flow_11">
+        <di:waypoint x="1045" y="512" />
+        <di:waypoint x="1045" y="554" />
+        <di:waypoint x="1125" y="554" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_12_di" bpmnElement="Flow_12">
+        <di:waypoint x="1300" y="554" />
+        <di:waypoint x="1390" y="554" />
+        <di:waypoint x="1390" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_13_di" bpmnElement="Flow_13">
+        <di:waypoint x="1300" y="456" />
+        <di:waypoint x="1340" y="456" />
+        <di:waypoint x="1340" y="188" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Flow_14_di" bpmnElement="Flow_14">
+        <di:waypoint x="1440" y="148" />
+        <di:waypoint x="1475" y="148" />
+      </bpmndi:BPMNEdge>
+
+      <bpmndi:BPMNEdge id="Assoc_Enroll_di" bpmnElement="Assoc_Enroll">
+        <di:waypoint x="305" y="529" />
+        <di:waypoint x="305" y="585" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Assoc_Sub_di" bpmnElement="Assoc_Sub">
+        <di:waypoint x="660" y="529" />
+        <di:waypoint x="660" y="585" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Assoc_Grade_di" bpmnElement="Assoc_Grade">
+        <di:waypoint x="877" y="529" />
+        <di:waypoint x="877" y="585" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Assoc_GPA_di" bpmnElement="Assoc_GPA">
+        <di:waypoint x="1212" y="590" />
+        <di:waypoint x="1212" y="610" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
