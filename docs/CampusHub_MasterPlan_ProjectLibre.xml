@@ -6,6 +6,7 @@
   <CreationDate>2026-12-16T08:00:00</CreationDate>
   <StartDate>2026-12-16T08:00:00</StartDate>
   <FinishDate>2027-04-06T17:00:00</FinishDate>
+  <StatusDate>2027-01-02T17:00:00</StatusDate>
   <ScheduleFromStart>1</ScheduleFromStart>
   <CalendarUID>1</CalendarUID>
   <MinutesPerDay>480</MinutesPerDay>
@@ -156,7 +157,11 @@
       <Finish>2026-12-23T17:00:00</Finish>
       <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>100</PercentComplete>
+      <ActualDuration>PT48H0M0S</ActualDuration>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>Done: PR #41 merged, Issue #1 closed, Jira Done.</Notes>
     </Task>
     <Task>
       <UID>3</UID>
@@ -171,7 +176,11 @@
       <Finish>2026-12-24T17:00:00</Finish>
       <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>90</PercentComplete>
+      <ActualDuration>PT50H24M0S</ActualDuration>
+      <RemainingDuration>PT5H36M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>In Review: PR #47 opened (docs/CH-8-asis-usecase-activity), CI green, awaiting Lead review &amp; merge (Issue #2).</Notes>
     </Task>
     <Task>
       <UID>4</UID>
@@ -186,7 +195,11 @@
       <Finish>2026-12-22T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>85</PercentComplete>
+      <ActualDuration>PT34H0M0S</ActualDuration>
+      <RemainingDuration>PT6H0M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>In Progress: Branch docs/CH-9-asis-bpmn-erd pushed (5 files verified), awaiting minor ERD/title block tweak + PR Closes #3.</Notes>
     </Task>
     <Task>
       <UID>5</UID>
@@ -201,7 +214,11 @@
       <Finish>2026-12-30T17:00:00</Finish>
       <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>85</PercentComplete>
+      <ActualDuration>PT40H48M0S</ActualDuration>
+      <RemainingDuration>PT7H12M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>In Progress: Branch docs/CH-10-asis-sequence-class pushed (4 files verified), awaiting ISS-02 Note/title block tweak + PR Closes #4.</Notes>
       <PredecessorLink>
         <PredecessorUID>4</PredecessorUID>
         <Type>1</Type>
@@ -220,7 +237,11 @@
       <Finish>2027-01-05T17:00:00</Finish>
       <Duration>PT72H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>100</PercentComplete>
+      <ActualDuration>PT72H0M0S</ActualDuration>
+      <RemainingDuration>PT0H0M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>Done: Proposal v1.0 submitted &amp; ProjectLibre Master Plan created; Issue #36 closed, Jira Done.</Notes>
       <PredecessorLink>
         <PredecessorUID>2</PredecessorUID>
         <Type>1</Type>
@@ -239,7 +260,11 @@
       <Finish>2027-01-05T17:00:00</Finish>
       <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT64H0M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>To Do: Issue #37 open, awaiting UI/UX wireframes &amp; VNUK design system.</Notes>
       <PredecessorLink>
         <PredecessorUID>3</PredecessorUID>
         <Type>1</Type>
@@ -258,7 +283,11 @@
       <Finish>2027-01-05T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>90</PercentComplete>
+      <ActualDuration>PT28H48M0S</ActualDuration>
+      <RemainingDuration>PT3H12M0S</RemainingDuration>
       <Priority>500</Priority>
+      <Notes>In Progress: 2 .docx drafts ~95% complete (Phu MSSV 24090006 &amp; email filled); 3 subtasks CH-49 (Nam), CH-50 (Dung), CH-51 (Phu); awaiting Dung email + review &amp; PR Closes #43.</Notes>
       <PredecessorLink>
         <PredecessorUID>5</PredecessorUID>
         <Type>1</Type>
@@ -327,6 +356,9 @@
       <Finish>2027-01-08T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
@@ -346,6 +378,9 @@
       <Finish>2027-01-14T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>11</PredecessorUID>
@@ -365,6 +400,9 @@
       <Finish>2027-01-20T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>12</PredecessorUID>
@@ -384,6 +422,9 @@
       <Finish>2027-01-26T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>12</PredecessorUID>
@@ -403,6 +444,9 @@
       <Finish>2027-01-11T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
@@ -422,6 +466,9 @@
       <Finish>2027-01-21T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>12</PredecessorUID>
@@ -441,6 +488,9 @@
       <Finish>2027-01-13T17:00:00</Finish>
       <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT48H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
@@ -460,6 +510,9 @@
       <Finish>2027-01-22T17:00:00</Finish>
       <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT56H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>17</PredecessorUID>
@@ -479,6 +532,9 @@
       <Finish>2027-01-14T17:00:00</Finish>
       <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT56H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>9</PredecessorUID>
@@ -498,6 +554,9 @@
       <Finish>2027-01-26T17:00:00</Finish>
       <Duration>PT64H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT64H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>19</PredecessorUID>
@@ -571,6 +630,9 @@
       <Finish>2027-02-22T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
@@ -590,6 +652,9 @@
       <Finish>2027-03-01T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>23</PredecessorUID>
@@ -609,6 +674,9 @@
       <Finish>2027-03-09T17:00:00</Finish>
       <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT48H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>24</PredecessorUID>
@@ -628,6 +696,9 @@
       <Finish>2027-02-25T17:00:00</Finish>
       <Duration>PT56H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT56H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
@@ -647,6 +718,9 @@
       <Finish>2027-03-02T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>26</PredecessorUID>
@@ -666,6 +740,9 @@
       <Finish>2027-03-09T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>27</PredecessorUID>
@@ -685,6 +762,9 @@
       <Finish>2027-02-19T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
@@ -704,6 +784,9 @@
       <Finish>2027-02-26T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
@@ -723,6 +806,9 @@
       <Finish>2027-03-04T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>21</PredecessorUID>
@@ -742,6 +828,9 @@
       <Finish>2027-03-09T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>30</PredecessorUID>
@@ -807,6 +896,9 @@
       <Finish>2027-03-17T17:00:00</Finish>
       <Duration>PT48H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT48H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>33</PredecessorUID>
@@ -826,6 +918,9 @@
       <Finish>2027-03-23T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>35</PredecessorUID>
@@ -845,6 +940,9 @@
       <Finish>2027-03-16T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>33</PredecessorUID>
@@ -864,6 +962,9 @@
       <Finish>2027-03-23T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>37</PredecessorUID>
@@ -883,6 +984,9 @@
       <Finish>2027-03-16T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>33</PredecessorUID>
@@ -902,6 +1006,9 @@
       <Finish>2027-03-23T17:00:00</Finish>
       <Duration>PT40H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT40H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>39</PredecessorUID>
@@ -963,6 +1070,9 @@
       <Finish>2027-03-26T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>41</PredecessorUID>
@@ -982,6 +1092,9 @@
       <Finish>2027-03-31T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>43</PredecessorUID>
@@ -1001,6 +1114,9 @@
       <Finish>2027-04-06T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>44</PredecessorUID>
@@ -1024,6 +1140,9 @@
       <Finish>2027-03-26T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>41</PredecessorUID>
@@ -1043,6 +1162,9 @@
       <Finish>2027-03-31T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>46</PredecessorUID>
@@ -1062,6 +1184,9 @@
       <Finish>2027-04-06T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>47</PredecessorUID>
@@ -1081,6 +1206,9 @@
       <Finish>2027-03-29T17:00:00</Finish>
       <Duration>PT32H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT32H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>41</PredecessorUID>
@@ -1100,6 +1228,9 @@
       <Finish>2027-04-01T17:00:00</Finish>
       <Duration>PT24H0M0S</Duration>
       <DurationFormat>7</DurationFormat>
+      <PercentComplete>0</PercentComplete>
+      <ActualDuration>PT0H0M0S</ActualDuration>
+      <RemainingDuration>PT24H0M0S</RemainingDuration>
       <Priority>500</Priority>
       <PredecessorLink>
         <PredecessorUID>49</PredecessorUID>
@@ -1176,6 +1307,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT48H0M0S</Work>
+      <ActualWork>PT48H0M0S</ActualWork>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <PercentWorkComplete>100</PercentWorkComplete>
       <Start>2026-12-16T08:00:00</Start>
       <Finish>2026-12-23T17:00:00</Finish>
     </Assignment>
@@ -1185,6 +1319,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT56H0M0S</Work>
+      <ActualWork>PT50H24M0S</ActualWork>
+      <RemainingWork>PT5H36M0S</RemainingWork>
+      <PercentWorkComplete>90</PercentWorkComplete>
       <Start>2026-12-16T08:00:00</Start>
       <Finish>2026-12-24T17:00:00</Finish>
     </Assignment>
@@ -1194,6 +1331,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT34H0M0S</ActualWork>
+      <RemainingWork>PT6H0M0S</RemainingWork>
+      <PercentWorkComplete>85</PercentWorkComplete>
       <Start>2026-12-16T08:00:00</Start>
       <Finish>2026-12-22T17:00:00</Finish>
     </Assignment>
@@ -1203,6 +1343,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT48H0M0S</Work>
+      <ActualWork>PT40H48M0S</ActualWork>
+      <RemainingWork>PT7H12M0S</RemainingWork>
+      <PercentWorkComplete>85</PercentWorkComplete>
       <Start>2026-12-23T08:00:00</Start>
       <Finish>2026-12-30T17:00:00</Finish>
     </Assignment>
@@ -1212,6 +1355,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT72H0M0S</Work>
+      <ActualWork>PT72H0M0S</ActualWork>
+      <RemainingWork>PT0H0M0S</RemainingWork>
+      <PercentWorkComplete>100</PercentWorkComplete>
       <Start>2026-12-24T08:00:00</Start>
       <Finish>2027-01-05T17:00:00</Finish>
     </Assignment>
@@ -1221,6 +1367,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT64H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT64H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2026-12-25T08:00:00</Start>
       <Finish>2027-01-05T17:00:00</Finish>
     </Assignment>
@@ -1230,6 +1379,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT28H48M0S</ActualWork>
+      <RemainingWork>PT3H12M0S</RemainingWork>
+      <PercentWorkComplete>90</PercentWorkComplete>
       <Start>2026-12-31T08:00:00</Start>
       <Finish>2027-01-05T17:00:00</Finish>
     </Assignment>
@@ -1239,6 +1391,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-06T08:00:00</Start>
       <Finish>2027-01-08T17:00:00</Finish>
     </Assignment>
@@ -1248,6 +1403,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-11T08:00:00</Start>
       <Finish>2027-01-14T17:00:00</Finish>
     </Assignment>
@@ -1257,6 +1415,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-15T08:00:00</Start>
       <Finish>2027-01-20T17:00:00</Finish>
     </Assignment>
@@ -1266,6 +1427,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-21T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
     </Assignment>
@@ -1275,6 +1439,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-06T08:00:00</Start>
       <Finish>2027-01-11T17:00:00</Finish>
     </Assignment>
@@ -1284,6 +1451,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-15T08:00:00</Start>
       <Finish>2027-01-21T17:00:00</Finish>
     </Assignment>
@@ -1293,6 +1463,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT48H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT48H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-06T08:00:00</Start>
       <Finish>2027-01-13T17:00:00</Finish>
     </Assignment>
@@ -1302,6 +1475,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT56H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT56H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-14T08:00:00</Start>
       <Finish>2027-01-22T17:00:00</Finish>
     </Assignment>
@@ -1311,6 +1487,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT56H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT56H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-06T08:00:00</Start>
       <Finish>2027-01-14T17:00:00</Finish>
     </Assignment>
@@ -1320,6 +1499,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT64H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT64H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-01-15T08:00:00</Start>
       <Finish>2027-01-26T17:00:00</Finish>
     </Assignment>
@@ -1329,6 +1511,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-17T08:00:00</Start>
       <Finish>2027-02-22T17:00:00</Finish>
     </Assignment>
@@ -1338,6 +1523,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-23T08:00:00</Start>
       <Finish>2027-03-01T17:00:00</Finish>
     </Assignment>
@@ -1347,6 +1535,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT48H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT48H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-02T08:00:00</Start>
       <Finish>2027-03-09T17:00:00</Finish>
     </Assignment>
@@ -1356,6 +1547,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT56H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT56H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-17T08:00:00</Start>
       <Finish>2027-02-25T17:00:00</Finish>
     </Assignment>
@@ -1365,6 +1559,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-26T08:00:00</Start>
       <Finish>2027-03-02T17:00:00</Finish>
     </Assignment>
@@ -1374,6 +1571,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-03T08:00:00</Start>
       <Finish>2027-03-09T17:00:00</Finish>
     </Assignment>
@@ -1383,6 +1583,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-17T08:00:00</Start>
       <Finish>2027-02-19T17:00:00</Finish>
     </Assignment>
@@ -1392,6 +1595,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-02-22T08:00:00</Start>
       <Finish>2027-02-26T17:00:00</Finish>
     </Assignment>
@@ -1401,6 +1607,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-01T08:00:00</Start>
       <Finish>2027-03-04T17:00:00</Finish>
     </Assignment>
@@ -1410,6 +1619,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-03T08:00:00</Start>
       <Finish>2027-03-09T17:00:00</Finish>
     </Assignment>
@@ -1419,6 +1631,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT48H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT48H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-10T08:00:00</Start>
       <Finish>2027-03-17T17:00:00</Finish>
     </Assignment>
@@ -1428,6 +1643,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-18T08:00:00</Start>
       <Finish>2027-03-23T17:00:00</Finish>
     </Assignment>
@@ -1437,6 +1655,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-10T08:00:00</Start>
       <Finish>2027-03-16T17:00:00</Finish>
     </Assignment>
@@ -1446,6 +1667,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-17T08:00:00</Start>
       <Finish>2027-03-23T17:00:00</Finish>
     </Assignment>
@@ -1455,6 +1679,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-10T08:00:00</Start>
       <Finish>2027-03-16T17:00:00</Finish>
     </Assignment>
@@ -1464,6 +1691,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT40H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT40H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-17T08:00:00</Start>
       <Finish>2027-03-23T17:00:00</Finish>
     </Assignment>
@@ -1473,6 +1703,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-24T08:00:00</Start>
       <Finish>2027-03-26T17:00:00</Finish>
     </Assignment>
@@ -1482,6 +1715,9 @@
       <ResourceUID>1</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-29T08:00:00</Start>
       <Finish>2027-03-31T17:00:00</Finish>
     </Assignment>
@@ -1491,6 +1727,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-04-02T08:00:00</Start>
       <Finish>2027-04-06T17:00:00</Finish>
     </Assignment>
@@ -1500,6 +1739,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-24T08:00:00</Start>
       <Finish>2027-03-26T17:00:00</Finish>
     </Assignment>
@@ -1509,6 +1751,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-29T08:00:00</Start>
       <Finish>2027-03-31T17:00:00</Finish>
     </Assignment>
@@ -1518,6 +1763,9 @@
       <ResourceUID>2</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-04-01T08:00:00</Start>
       <Finish>2027-04-06T17:00:00</Finish>
     </Assignment>
@@ -1527,6 +1775,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT32H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT32H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-24T08:00:00</Start>
       <Finish>2027-03-29T17:00:00</Finish>
     </Assignment>
@@ -1536,6 +1787,9 @@
       <ResourceUID>3</ResourceUID>
       <Units>1</Units>
       <Work>PT24H0M0S</Work>
+      <ActualWork>PT0H0M0S</ActualWork>
+      <RemainingWork>PT24H0M0S</RemainingWork>
+      <PercentWorkComplete>0</PercentWorkComplete>
       <Start>2027-03-30T08:00:00</Start>
       <Finish>2027-04-01T17:00:00</Finish>
     </Assignment>
