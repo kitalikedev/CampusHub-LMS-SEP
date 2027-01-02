@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2027-01-02T06:45:00.000Z" agent="draw.io" version="26.0.0" type="device">
+  <diagram id="uc-asis-01" name="UC-ASIS-01">
+    <mxGraphModel dx="1280" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1040" math="0" shadow="0" defaultFontFamily="Helvetica">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- System Boundary -->
+        <mxCell id="sys_boundary" value="CampusHub LMS v3 (As-Is)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;verticalAlign=top;align=center;fontFamily=Helvetica;fontSize=14;fontStyle=1;fontColor=#000000;spacingTop=8;container=1;pointerEvents=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="30" width="440" height="960" as="geometry" />
+        </mxCell>
+
+        <!-- 13 Use Cases (concise UML 2.5 naming, solid ellipse borders) -->
+        <mxCell id="uc_01_register" value="Đăng ký tài khoản&lt;br&gt;(tự chọn vai trò)" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fontStyle=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="95" y="50" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_02_login" value="Đăng nhập" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="120" y="120" width="200" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_03_enroll" value="Đăng ký học tự do" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="110" y="195" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_04_submit" value="Nộp bài bằng link" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="110" y="260" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_05_transcript" value="Xem bảng điểm" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="115" y="325" width="210" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_06_schedule" value="Xem lịch học" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="115" y="390" width="210" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_07_view_courses" value="Xem mọi khóa học" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="110" y="455" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_08_view_ann_asg" value="Xem thông báo &amp;amp; bài tập" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="100" y="520" width="240" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_09_create_asg" value="Tạo bài tập có trọng số" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="105" y="595" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_10_create_course" value="Tạo khóa học" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="120" y="660" width="200" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_11_post_ann" value="Đăng thông báo lớp" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="110" y="725" width="220" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_12_add_schedule" value="Thêm lịch học (qua API)" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="105" y="790" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_13_grade" value="Xem bài nộp &amp;amp; chấm điểm&lt;br&gt;(0-100) kèm nhận xét" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#F5F5F5;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="860" width="260" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- 4 UML 2.5 Actors -->
+        <mxCell id="actor_guest" value="Khách" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="110" y="100" width="36" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_student" value="Sinh viên" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="110" y="340" width="36" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="110" y="700" width="36" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_instructor" value="Giảng viên" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Helvetica;fontSize=12;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="860" y="590" width="36" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Khách (2) -->
+        <mxCell id="edge_guest_reg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_guest" target="uc_01_register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_guest_login" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_guest" target="uc_02_login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Sinh viên (6) -->
+        <mxCell id="edge_stu_enroll" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_03_enroll">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_submit" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_04_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_transcript" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.42;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_05_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_schedule" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.54;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_06_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.66;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.78;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Admin (6) -->
+        <mxCell id="edge_adm_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_create_course" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_10_create_course">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_post_ann" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.58;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_11_post_ann">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_add_sched" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.72;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_12_add_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_grade" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_13_grade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Giảng viên (8 contiguous, 0 crossings on right) -->
+        <mxCell id="edge_ins_schedule" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.14;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_06_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.24;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.34;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_create_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.45;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_09_create_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_create_course" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.56;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_10_create_course">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_post_ann" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.66;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_11_post_ann">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_add_sched" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.76;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_12_add_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_grade" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.86;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_13_grade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Concise UML Notes (0 crossings on right!) -->
+        <mxCell id="note_iss01" value="&lt;b&gt;ISS-01:&lt;/b&gt; Cho phép tự đăng ký công khai và gửi vai trò từ client (khách có thể tự chọn vai trò ADMIN)." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=16;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=10;fontFamily=Helvetica;fontSize=11;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="65" width="380" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss01" value="" style="edgeStyle=none;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_01_register" target="note_iss01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="note_iss09" value="&lt;b&gt;ISS-09:&lt;/b&gt; Admin chưa có trang quản trị riêng; API tạo bài tập và xem bài nộp chỉ cấp cho Giảng viên (trả 403)." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=16;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=10;fontFamily=Helvetica;fontSize=11;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="30" y="845" width="230" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss09" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="note_iss09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="note_iss02" value="&lt;b&gt;ISS-02:&lt;/b&gt; Không kiểm tra giảng viên phụ trách lớp khi chấm điểm (xem danh sách bài nộp chỉ dành cho GV)." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=16;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=10;fontFamily=Helvetica;fontSize=11;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="882" width="380" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss02" value="" style="edgeStyle=none;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_13_grade" target="note_iss02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Compact Title Block (Top-Right / Above Instructor, standard draw.io style) -->
+        <mxCell id="title_block" value="&lt;b&gt;Mã sơ đồ:&lt;/b&gt; UC-ASIS-01 &amp;nbsp;|&amp;nbsp; &lt;b&gt;Phiên bản:&lt;/b&gt; v1.0&lt;br&gt;&lt;b&gt;Tên:&lt;/b&gt; Use Case hiện trạng (As-Is)&lt;br&gt;&lt;b&gt;Người vẽ:&lt;/b&gt; Nguyễn Anh Dũng&lt;br&gt;&lt;b&gt;Ngày:&lt;/b&gt; 02/01/2027&lt;br&gt;&lt;b&gt;Tham chiếu:&lt;/b&gt; 01-AS-IS, 07-DIAGRAMS §3, ISS-01, ISS-02, ISS-09" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;fontFamily=Helvetica;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="830" y="185" width="380" height="96" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

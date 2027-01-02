@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2027-01-02T06:45:00.000Z" agent="draw.io" version="26.0.0" type="device">
+  <diagram id="act-asis-01" name="ACT-ASIS-01">
+    <mxGraphModel dx="1280" dy="1290" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1290" math="0" shadow="0" defaultFontFamily="Helvetica">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- 3 Vertical UML 2.5 Activity Partitions (Swimlanes): Sinh viên | Hệ thống | Giảng viên -->
+        <mxCell id="lane_student" value="Sinh viên" style="swimlane;startSize=34;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontStyle=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="300" height="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_system" value="Hệ thống" style="swimlane;startSize=34;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontStyle=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="30" width="590" height="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_instructor" value="Giảng viên" style="swimlane;startSize=34;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontStyle=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="920" y="30" width="330" height="1230" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LANE: SINH VIÊN ==================== -->
+        <mxCell id="act_start" value="" style="ellipse;html=1;aspect=fixed;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="137" y="52" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="act_stu_submit" value="Chọn bài tập, nhập link&lt;br&gt;bài nộp &amp;amp; nhấn Nộp bài" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="50" y="106" width="200" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_view" value="Xem màn hình?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="80" y="616" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="act_stu_view_status" value="Xem trạng thái bài tập&lt;br&gt;trên trang lớp" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="95" y="718" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="act_end_status" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="173" y="796" width="28" height="28" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_stu_view_transcript" value="Xem bảng điểm &amp;amp; GPA" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="55" y="1100" width="190" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="act_end_transcript" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane_student">
+          <mxGeometry x="136" y="1176" width="28" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LANE: HỆ THỐNG ==================== -->
+        <mxCell id="act_sys_recv_submit" value="Nhận yêu cầu nộp bài&lt;br&gt;(không kiểm tra hạn nộp - ISS-06)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="145" y="106" width="240" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_resubmit" value="SV đã nộp bài&lt;br&gt;này trước đó?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="195" y="186" width="140" height="62" as="geometry" />
+        </mxCell>
+
+        <!-- Note ISS-03 #1 placed cleanly INSIDE Hệ thống right beside duplicate branch (0 lane crossings!) -->
+        <mxCell id="note_iss03_1" value="&lt;b&gt;ISS-03:&lt;/b&gt; Không có ràng buộc duy nhất nên nộp lại tạo bản ghi trùng." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=14;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=8;fontFamily=Helvetica;fontSize=10.5;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="380" y="170" width="190" height="68" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_insert_ok" value="Lưu bản ghi submissions mới&lt;br&gt;(grade = NULL)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="20" y="280" width="210" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_insert_dup" value="&lt;b&gt;Tạo thêm bản ghi submissions trùng&lt;/b&gt;&lt;br&gt;(không ghi đè bản cũ - ISS-03)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#EDEDED;strokeColor=#000000;strokeWidth=2.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="295" y="276" width="250" height="58" as="geometry" />
+        </mxCell>
+
+        <mxCell id="merge_submit" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="lane_system">
+          <mxGeometry x="245" y="366" width="36" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_list_subs" value="Trả danh sách bài nộp của bài tập&lt;br&gt;(gồm cả các bản nộp trùng)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="145" y="446" width="240" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_save_grade" value="Lưu điểm &amp;amp; nhận xét vào bản ghi chọn&lt;br&gt;(không kiểm tra GV phụ trách - ISS-02)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="145" y="534" width="250" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- ISS-04 action + local note side-by-side inside Hệ thống -->
+        <mxCell id="act_sys_course_status" value="&lt;b&gt;Hiển thị danh sách bài tập trang lớp&lt;/b&gt;&lt;br&gt;Gắn sai &quot;Đã nộp - Chờ chấm&quot; (ISS-04)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#EDEDED;strokeColor=#000000;strokeWidth=2.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="95" y="618" width="250" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="note_iss04" value="&lt;b&gt;ISS-04:&lt;/b&gt; Trang lớp hiển thị &quot;Đã nộp - Chờ chấm&quot; cho cả bài SV chưa nộp." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=14;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=8;fontFamily=Helvetica;fontSize=10.5;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="380" y="615" width="190" height="64" as="geometry" />
+        </mxCell>
+
+        <!-- Branch B: Transcript -->
+        <mxCell id="act_sys_transcript" value="Truy vấn bảng điểm (my-transcript)&lt;br&gt;Đọc bản ghi submissions đầu tiên tìm thấy" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="135" y="812" width="260" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec_dup_record" value="Có bản ghi&lt;br&gt;nộp trùng?" style="rhombus;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="195" y="894" width="140" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_calc_gpa" value="Tính điểm môn &amp;amp; GPA&lt;br&gt;(môn chưa chấm bị tính F - ISS-05)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="20" y="986" width="220" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_sys_read_old" value="&lt;b&gt;Đọc trúng bản ghi cũ (grade = NULL)&lt;/b&gt;&lt;br&gt;Điểm vừa chấm bị &quot;mất&quot; (ISS-03)" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#EDEDED;strokeColor=#000000;strokeWidth=2.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="295" y="984" width="260" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="merge_transcript" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="lane_system">
+          <mxGeometry x="245" y="1106" width="36" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Note ISS-03 #2 placed cleanly INSIDE Hệ thống right below act_sys_read_old (0 lane crossings!) -->
+        <mxCell id="note_iss03_2" value="&lt;b&gt;ISS-03:&lt;/b&gt; Điểm gắn trên từng bản nộp nên đọc bản cũ làm điểm GV vừa chấm biến mất." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=14;verticalAlign=middle;align=left;spacingLeft=8;spacingRight=8;fontFamily=Helvetica;fontSize=10.5;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_system">
+          <mxGeometry x="345" y="1128" width="225" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LANE: GIẢNG VIÊN ==================== -->
+        <mxCell id="act_ins_open" value="Mở danh sách bài nộp&lt;br&gt;của bài tập" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_instructor">
+          <mxGeometry x="65" y="358" width="200" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ins_grade" value="Chọn bài nộp, nhập điểm&lt;br&gt;(0-100), nhận xét &amp;amp; Lưu" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_instructor">
+          <mxGeometry x="65" y="446" width="200" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- Compact Title Block tucked cleanly at bottom of Giảng viên lane (no outer bloat!) -->
+        <mxCell id="title_block" value="&lt;b&gt;Mã sơ đồ:&lt;/b&gt; ACT-ASIS-01 &amp;nbsp;|&amp;nbsp; &lt;b&gt;v1.0&lt;/b&gt;&lt;br&gt;&lt;b&gt;Tên:&lt;/b&gt; Activity nộp - chấm - xem điểm (As-Is)&lt;br&gt;&lt;b&gt;Người vẽ:&lt;/b&gt; Nguyễn Anh Dũng&lt;br&gt;&lt;b&gt;Ngày:&lt;/b&gt; 02/01/2027&lt;br&gt;&lt;b&gt;Tham chiếu:&lt;/b&gt; 01-AS-IS, 07-DIAGRAMS §3,&lt;br&gt;ISS-03, ISS-04 (ISS-02, ISS-05, ISS-06)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=8;fontFamily=Helvetica;fontSize=11;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="lane_instructor">
+          <mxGeometry x="25" y="1090" width="280" height="114" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== CONTROL FLOWS (UML 2.5 — 0 crossings!) ==================== -->
+        <mxCell id="cf_01" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_student" source="act_start" target="act_stu_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_02" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_stu_submit" target="act_sys_recv_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_03" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_recv_submit" target="dec_resubmit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_04a" value="[Chưa nộp]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="dec_resubmit" target="act_sys_insert_ok">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_04b" value="[Nộp lại]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="dec_resubmit" target="act_sys_insert_dup">
+          <mxGeometry x="-0.1" y="-14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_05a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_insert_ok" target="merge_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_05b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_insert_dup" target="merge_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_06" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="merge_submit" target="act_ins_open">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_07" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_ins_open" target="act_sys_list_subs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1085" y="458" />
+              <mxPoint x="595" y="458" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_08" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_sys_list_subs" target="act_ins_grade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_09" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_ins_grade" target="act_sys_save_grade">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1085" y="591" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_sys_save_grade" target="dec_view">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="591" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_11a" value="[Trang lớp]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_view" target="act_sys_course_status">
+          <mxGeometry x="0.35" y="14" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_12a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_sys_course_status" target="act_stu_view_status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="773" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_13a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_student" source="act_stu_view_status" target="act_end_status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_11b" value="[Bảng điểm]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="dec_view" target="act_sys_transcript">
+          <mxGeometry x="0.46" y="14" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="676" />
+              <mxPoint x="70" y="869" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_12b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_transcript" target="dec_dup_record">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_13b_ok" value="[Không trùng]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="dec_dup_record" target="act_sys_calc_gpa">
+          <mxGeometry x="-0.2" y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_13b_bug" value="[Có bản trùng]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="dec_dup_record" target="act_sys_read_old">
+          <mxGeometry x="-0.2" y="-12" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_14a" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_calc_gpa" target="merge_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_14b" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.8;exitX=0.32;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_read_old" target="merge_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="merge_transcript" target="act_stu_view_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cf_16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endSize=8;strokeColor=#000000;strokeWidth=1.2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_student" source="act_stu_view_transcript" target="act_end_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Local UML Note Connectors (all stay strictly inside Hệ thống, 0 lane crossings!) -->
+        <mxCell id="edge_note_iss03_1" value="" style="edgeStyle=none;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.72;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_insert_dup" target="note_iss03_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss04" value="" style="edgeStyle=none;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_course_status" target="note_iss04">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss03_2" value="" style="edgeStyle=none;dashed=1;dashPattern=5 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=0.68;exitY=1;exitDx=0;exitDy=0;entryX=0.56;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="lane_system" source="act_sys_read_old" target="note_iss03_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
