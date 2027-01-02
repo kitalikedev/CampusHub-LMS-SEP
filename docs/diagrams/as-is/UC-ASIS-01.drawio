@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-29T06:05:00.000Z" agent="CampusHub-SEP-Group2" version="26.0.0" type="device">
+  <diagram id="uc-asis-01" name="UC-ASIS-01">
+    <mxGraphModel dx="1680" dy="1180" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1180" math="0" shadow="0" defaultFontFamily="Segoe UI">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Page Header (Monochrome Black & White) -->
+        <mxCell id="hdr_title" value="UC-ASIS-01 — Sơ đồ Use Case Hiện trạng (As-Is)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=22;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="900" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="Hệ thống CampusHub LMS v3 (Hiện trạng trước thiết kế lại) · Chuẩn UML 2.5 Use Case Diagram" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=13;fontColor=#333333;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="56" width="900" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_rule" value="" style="line;strokeWidth=2;fillColor=none;strokeColor=#000000;rotatable=0;points=[];" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1100" height="10" as="geometry" />
+        </mxCell>
+
+        <!-- Title Block (Khung thông tin sơ đồ) -->
+        <mxCell id="title_block" value="KHUNG THÔNG TIN SƠ ĐỒ" style="swimlane;startSize=26;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fillColor=#1A1A1A;strokeColor=#000000;fontColor=#FFFFFF;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="20" width="460" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="tb_content" value="&lt;b&gt;Mã sơ đồ:&lt;/b&gt; UC-ASIS-01 &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; &lt;b&gt;Phiên bản:&lt;/b&gt; v1.0 &amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp; &lt;b&gt;Ngày:&lt;/b&gt; 2026-12-29&lt;br&gt;&lt;b&gt;Tên:&lt;/b&gt; Use Case Hiện trạng (As-Is) — CampusHub LMS v3&lt;br&gt;&lt;b&gt;Người vẽ:&lt;/b&gt; Nguyễn Anh Dũng (Frontend &amp;amp; UX · Group 2, VNUK)&lt;br&gt;&lt;b&gt;Tham chiếu:&lt;/b&gt; 01-AS-IS · 07-DIAGRAMS §3 · ISS-01, ISS-02, ISS-09" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;spacingLeft=10;spacingRight=8;spacingTop=2;strokeColor=none;fillColor=none;" vertex="1" parent="title_block">
+          <mxGeometry x="0" y="26" width="460" height="88" as="geometry" />
+        </mxCell>
+
+        <!-- System Boundary -->
+        <mxCell id="sys_boundary" value="Hệ thống CampusHub LMS v3 (As-Is)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=2;verticalAlign=top;align=center;fontFamily=Segoe UI;fontSize=15;fontStyle=1;fontColor=#000000;spacingTop=10;container=1;pointerEvents=0;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry x="340" y="130" width="560" height="1010" as="geometry" />
+        </mxCell>
+
+        <!-- 13 Use Cases ordered for minimal crossings:
+             1-2: Khách | 3-5: SV | 6: SV+GV | 7-8: SV+GV+Admin | 9: GV only | 10-13: GV+Admin -->
+        <mxCell id="uc_01_register" value="&lt;b&gt;Tự đăng ký tài khoản &amp;amp; tự chọn vai trò&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b&gt;[⚠ ISS-01: Chọn được ADMIN/INSTRUCTOR]&lt;/b&gt;&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=3;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="55" width="380" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_02_login" value="Đăng nhập&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/auth/login)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="132" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_03_enroll" value="Đăng ký học tự do&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(bất kỳ lúc nào, không kiểm tra ràng buộc)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="204" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_04_submit" value="Nộp bài bằng link&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/assignments/{id}/submit)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="274" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_05_transcript" value="Xem bảng điểm&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(GET /api/grades/my-transcript)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="344" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_06_schedule" value="Xem lịch học&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(GET /api/schedules/my-schedule)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="414" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_07_view_courses" value="Xem mọi khóa học&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(GET /api/courses, /api/courses/{id})&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="484" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_08_view_ann_asg" value="Xem thông báo &amp;amp; bài tập&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(GET /announcements, /assignments)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#F2F2F2;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="554" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_09_create_asg" value="Tạo bài tập có trọng số&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/courses/{id}/assignments · chỉ GV)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="624" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_10_create_course" value="Tạo khóa học&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/courses)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="694" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_11_post_ann" value="Đăng thông báo lớp&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/courses/{id}/announcements)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="764" width="380" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_12_grade" value="&lt;b&gt;Chấm điểm (0–100) &amp;amp; nhận xét&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(kèm xem bài nộp · ⚠ ISS-02: không kiểm tra GV lớp)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#EFEFEF;strokeColor=#000000;strokeWidth=2;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="834" width="380" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_13_add_schedule" value="Thêm lịch học qua API&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot; color=&quot;#333333&quot;&gt;(POST /api/courses/{id}/schedules · chưa có UI)&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fontFamily=Segoe UI;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="sys_boundary">
+          <mxGeometry x="90" y="908" width="380" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- 4 UML 2.5 Actors: Left = Khách, Sinh viên, Admin | Right = Giảng viên -->
+        <mxCell id="actor_guest" value="Khách" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="140" y="205" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_student" value="Sinh viên" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="140" y="455" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="140" y="830" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_instructor" value="Giảng viên" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#000000;strokeColor=#000000;strokeWidth=2;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="690" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Khách (2) -->
+        <mxCell id="edge_guest_reg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2.5;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_guest" target="uc_01_register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_guest_login" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_guest" target="uc_02_login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Sinh viên (6 contiguous: UC-03..UC-08) -->
+        <mxCell id="edge_stu_enroll" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_03_enroll">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_submit" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_04_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_transcript" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.42;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_05_transcript">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_schedule" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.54;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_06_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.66;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_stu_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.78;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Admin (Bottom-Left — connects cleanly to UC-07, UC-08, UC-10..UC-13) -->
+        <mxCell id="edge_adm_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_create_course" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_10_create_course">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_post_ann" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.58;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_11_post_ann">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_grade" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_12_grade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_adm_add_sched" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#333333;strokeWidth=1.5;exitX=1;exitY=0.82;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_13_add_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Associations: Giảng viên (Sole Right Actor — 8 contiguous UC-06..UC-13, ZERO crossings!) -->
+        <mxCell id="edge_ins_schedule" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.14;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_06_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.24;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_07_view_courses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.34;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_08_view_ann_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_create_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.45;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_09_create_asg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_create_course" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.56;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_10_create_course">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_post_ann" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.66;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_11_post_ann">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_grade" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.76;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_12_grade">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ins_add_sched" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.86;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_instructor" target="uc_13_add_schedule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Note for Admin (Bottom-Left directly below Admin actor) -->
+        <mxCell id="note_iss09" value="&lt;b&gt;⚠ ISS-09 (P1) — Vai trò Admin chưa tách biệt&lt;/b&gt;&lt;br&gt;• Admin không có trang quản trị riêng, dùng gần giống Giảng viên.&lt;br&gt;• UI hiện nút &lt;i&gt;Tạo bài tập&lt;/i&gt; &amp;amp; &lt;i&gt;Xem bài nộp&lt;/i&gt; nhưng API chỉ cấp cho GV nên trả &lt;b&gt;403 Forbidden&lt;/b&gt;.&lt;br&gt;• &lt;i&gt;GET /courses/{id}/students&lt;/i&gt; &amp;amp; &lt;i&gt;POST /courses/{id}/schedules&lt;/i&gt; chưa có UI." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=16;verticalAlign=top;align=left;spacingLeft=10;spacingRight=10;spacingTop=8;fontFamily=Segoe UI;fontSize=10.5;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="30" y="980" width="280" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss09" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;dashed=1;dashPattern=6 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="note_iss09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== RIGHT COLUMN: NOTES & LEGEND (1180..1640) ==================== -->
+        <!-- Primary Defect Callout: ISS-01 -->
+        <mxCell id="note_iss01" value="&lt;b&gt;⚠ LỖI NGHIÊM TRỌNG — ISS-01 (P0)&lt;/b&gt;&lt;br&gt;• &lt;b&gt;POST /api/auth/register&lt;/b&gt; mở công khai cho Khách.&lt;br&gt;• &lt;i&gt;schemas/auth.py&lt;/i&gt; nhận trực tiếp trường &lt;b&gt;role&lt;/b&gt; từ client.&lt;br&gt;• Khách gọi API thẳng có thể tự tạo tài khoản vai trò &lt;b&gt;ADMIN&lt;/b&gt; hoặc &lt;b&gt;INSTRUCTOR&lt;/b&gt;.&lt;br&gt;• &lt;i&gt;To-Be:&lt;/i&gt; Bỏ đăng ký công khai, chỉ Admin tạo tài khoản (BR-ACC-01)." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=20;verticalAlign=top;align=left;spacingLeft=10;spacingRight=12;spacingTop=8;fontFamily=Segoe UI;fontSize=11;fillColor=#E8E8E8;strokeColor=#000000;strokeWidth=2.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="160" width="460" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss01" value="" style="edgeStyle=none;dashed=1;dashPattern=6 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.42;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_01_register" target="note_iss01">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Secondary Context Note: Submission & Enrollment weaknesses -->
+        <mxCell id="note_other_asis" value="&lt;b&gt;Ghi chú hạn chế hiện trạng (01-AS-IS)&lt;/b&gt;&lt;br&gt;• &lt;b&gt;Đăng ký học:&lt;/b&gt; Không có học kỳ, không kiểm tra sĩ số, trùng lịch, tiên quyết hay giới hạn tín chỉ.&lt;br&gt;• &lt;b&gt;Nộp bài / Bảng điểm:&lt;/b&gt; Không chặn nộp trễ (ISS-06), nộp lại tạo bản ghi trùng gây mất điểm (ISS-03), trang lớp hiển thị sai trạng thái (ISS-04), môn chưa có điểm bị tính F (ISS-05).&lt;br&gt;• Xem luồng chi tiết &lt;b&gt;ISS-03, ISS-04&lt;/b&gt; tại sơ đồ &lt;b&gt;ACT-ASIS-01&lt;/b&gt;." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=18;verticalAlign=top;align=left;spacingLeft=10;spacingRight=12;spacingTop=8;fontFamily=Segoe UI;fontSize=11;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="325" width="460" height="140" as="geometry" />
+        </mxCell>
+
+        <!-- Legend (Middle-Right, pure B&W) -->
+        <mxCell id="legend" value="CHÚ GIẢI (LEGEND)" style="swimlane;startSize=24;html=1;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fillColor=#E6E6E6;strokeColor=#000000;fontColor=#000000;swimlaneFillColor=#FFFFFF;collapsible=0;rounded=0;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="510" width="460" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_norm" value="" style="ellipse;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="36" width="38" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_norm_t" value="Use Case riêng theo vai trò (nền trắng, viền liền)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="34" width="386" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_shared" value="" style="ellipse;html=1;fillColor=#F2F2F2;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="64" width="38" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_shared_t" value="Use Case dùng chung nhiều vai trò (nền xám rất nhạt)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="62" width="386" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_err" value="" style="ellipse;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=3;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="92" width="38" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_err_t" value="Use Case lỗi nghiêm trọng — ISS-01 (viền liền 3px, tô xám)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;fontStyle=1;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="90" width="386" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_warn" value="" style="ellipse;html=1;fillColor=#EFEFEF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="120" width="38" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_uc_warn_t" value="Use Case lỗi phân quyền — ISS-02 (viền liền 2px, tô xám nhẹ)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="118" width="386" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_line_assoc" value="" style="line;strokeWidth=1.5;fillColor=none;strokeColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="148" width="38" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_line_assoc_t" value="Đường liên kết UML Association (Tác nhân – Use Case)" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="143" width="386" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_note_line" value="" style="line;strokeWidth=1.5;dashed=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="14" y="174" width="38" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_note_line_t" value="Đường nét đứt gắn UML Note giải thích lỗi ISS-xx" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#000000;" vertex="1" parent="legend">
+          <mxGeometry x="62" y="169" width="386" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- Note for Grading: ISS-02 -->
+        <mxCell id="note_iss02" value="&lt;b&gt;⚠ ISS-02 (P0) — Thiếu kiểm tra giảng viên phụ trách&lt;/b&gt;&lt;br&gt;• &lt;b&gt;POST /api/submissions/{id}/grade&lt;/b&gt; (cùng Tạo bài tập, Đăng thông báo) không kiểm tra giảng viên có phụ trách lớp hay không.&lt;br&gt;• Giảng viên bất kỳ có thể chấm điểm ở lớp của người khác.&lt;br&gt;• &lt;i&gt;Lưu ý:&lt;/i&gt; Xem danh sách bài nộp (&lt;i&gt;GET /submissions&lt;/i&gt;) chỉ cấp cho GV." style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=18;verticalAlign=top;align=left;spacingLeft=10;spacingRight=12;spacingTop=8;fontFamily=Segoe UI;fontSize=11;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="945" width="460" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_iss02" value="" style="edgeStyle=none;dashed=1;dashPattern=6 4;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.39;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_12_grade" target="note_iss02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
