@@ -92,12 +92,12 @@
         <mxCell id="edge_stu_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.66;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_07_view_courses">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="edge_stu_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.78;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_08_view_ann_asg">
+        <mxCell id="edge_stu_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.78;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_student" target="uc_08_view_ann_asg">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
 
-        <!-- Associations: Admin (6, with clean arc jump on single crossing) -->
-        <mxCell id="edge_adm_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;jumpStyle=arc;jumpSize=8;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_07_view_courses">
+        <!-- Associations: Admin (6) -->
+        <mxCell id="edge_adm_courses" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_07_view_courses">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="edge_adm_ann_asg" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_admin" target="uc_08_view_ann_asg">
